@@ -1,6 +1,6 @@
 cask "tokenmeter" do
-  version "0.2.1"
-  sha256 "376d9f7e8519e21b6a6f2a0c123efb1b518dadffdcb3dad9cce5dc3e73e8fe7f"
+  version "0.2.2"
+  sha256 "102a28edb5ae7d36ca20f8a78b5f398094d28ae269a941ce803e8fb2ae0d1e35"
 
   url "https://github.com/Kartax/tokenmeter/releases/download/v#{version}/TokenMeter.dmg"
   name "TokenMeter"
