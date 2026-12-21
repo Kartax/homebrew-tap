@@ -46,13 +46,13 @@ jobs:
           tap_dir="$(brew --repository)/Library/Taps/kartax/homebrew-tap"
           mkdir -p "$(dirname "$tap_dir")"
           ln -s "$GITHUB_WORKSPACE" "$tap_dir"
+          brew trust --cask kartax/tap/immich-desktop
           brew style --cask kartax/tap/immich-desktop
           brew audit --cask --strict kartax/tap/immich-desktop
 
       - name: Smoke-test cask installation
         if: steps.change.outputs.changed == 'true'
         run: |
-          brew trust --cask kartax/tap/immich-desktop
           brew install --cask kartax/tap/immich-desktop
           test -d /Applications/ImmichDesktop.app
           brew uninstall --cask kartax/tap/immich-desktop
