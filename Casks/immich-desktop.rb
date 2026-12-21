@@ -1,6 +1,6 @@
 cask "immich-desktop" do
-  version "2.0.1"
-  sha256 "5e14e7220bf61956302b9a568c4c081e45ea1cdf44b24e2837847c6eb56e3388"
+  version "2.1.0"
+  sha256 "45c3bbd7783918a952d052b61d4cab3912cb61d1a328c4840f330ab0db8da7d4"
 
   url "https://github.com/Kartax/immich-desktop-app/releases/download/v#{version}/ImmichDesktop.dmg"
   name "Immich Desktop"
