@@ -1,5 +1,5 @@
 name: Update Immich Desktop cask
-run-name: Update Immich Desktop ${{ inputs.tag || 'latest stable' }}
+run-name: Update Immich Desktop ${{ inputs.tag }}
 
 on:
   workflow_dispatch:
@@ -8,8 +8,6 @@ on:
         description: Stable Immich Desktop release tag
         required: true
         type: string
-  schedule:
-    - cron: "17 */6 * * *"
 
 permissions:
   contents: write

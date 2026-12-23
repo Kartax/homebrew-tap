@@ -1,5 +1,5 @@
 name: Update TokenMeter cask
-run-name: Update TokenMeter ${{ inputs.tag || 'latest stable' }}
+run-name: Update TokenMeter ${{ inputs.tag }}
 
 on:
   workflow_dispatch:
@@ -8,8 +8,6 @@ on:
         description: Stable TokenMeter release tag
         required: true
         type: string
-  schedule:
-    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
